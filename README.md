@@ -20,7 +20,6 @@ A blue-team lab on Wazuh SIEM: simulating attacks, detecting them, and writing i
 
 ## Currently working on
 - A firewall in C (NFQUEUE) that blocks the attacks from my labs and feeds alerts to Wazuh — low-level packet parsing, fuzz-tested.
-- Phase 3 of the AD lab: Microsoft Sentinel + KQL detection-as-code.
 
 ## Experience
 
@@ -28,4 +27,4 @@ Hands-on experience through an IT internship covering QA testing, penetration te
 
 ## Tools & tech used across these projects
 
-Python · C · PowerShell · Active Directory · Wazuh · BloodHound · Impacket · hashcat · MITRE ATT&CK · OWASP · Linux
+Python · C · PowerShell · Active Directory · Wazuh · BloodHound · Impacket · hashcat · MITRE ATT&CK · OWASP · Linux 
