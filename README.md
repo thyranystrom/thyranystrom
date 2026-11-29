@@ -19,7 +19,7 @@ A static analysis tool with AST-based taint analysis and a WordPress-aware rule 
 A blue-team lab on Wazuh SIEM: simulating attacks, detecting them, and writing incident reports mapped to MITRE ATT&CK — including a full SQL injection → RCE chain and its remediation.
 
 ## Currently working on
-- A firewall in C (NFQUEUE) that blocks the attacks from my labs and feeds alerts to Wazuh — low-level packet parsing, fuzz-tested.
+- A firewall in C (NFQUEUE) that blocks the attacks from my labs and feeds alerts to Wazuh and Sentinel — low-level packet parsing, fuzz-tested.
 
 ## Experience
 
