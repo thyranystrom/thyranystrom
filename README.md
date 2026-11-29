@@ -6,9 +6,9 @@ Most of what I build follows one thread: find vulnerabilities, fix them, verify 
 
 ## Featured projects
 
-**[ad-lab](https://github.com/thyranystrom/ad-lab) — Active Directory attack & detection lab** 
+**[ad-lab](https://github.com/thyranystrom/ad-lab) — Active Directory attack & detection lab**
 
-Built a Windows AD domain from scratch, attacked it from Kali (BloodHound, Kerberoasting, password spraying), then detected each attack in the logs — including finding that the right audit policy wasn't enabled. Full write-ups with MITRE ATT&CK mappings and remediation. Next: forwarding logs to Microsoft Sentinel with KQL detection rules.
+Built a Windows AD domain from scratch, attacked it from Kali (BloodHound, Kerberoasting, password spraying), then detected each attack — on the DC and in **Microsoft Sentinel** with KQL analytics rules, including alert-grouping tuning. The whole Sentinel stack is managed as **detection-as-code** with Terraform and a GitHub Actions pipeline (OIDC, no stored secrets). Full write-ups with MITRE ATT&CK mappings and remediation.
 
 **[scanner](https://github.com/thyranystrom/scanner) — SAST tool for WooCommerce/WordPress**
 
@@ -27,4 +27,4 @@ Hands-on experience through an IT internship covering QA testing, penetration te
 
 ## Tools & tech used across these projects
 
-Python · C · PowerShell · Active Directory · Wazuh · BloodHound · Impacket · hashcat · MITRE ATT&CK · OWASP · Linux 
+Python · C · PowerShell · Active Directory · Microsoft Sentinel · KQL · Azure · Terraform · GitHub Actions · Wazuh · BloodHound · Impacket · hashcat · Burp Suite · Docker · MITRE ATT&CK · OWASP · Linux
