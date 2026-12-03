@@ -20,6 +20,7 @@ A blue-team lab on Wazuh SIEM: simulating attacks, detecting them, and writing i
 
 ## Currently working on
 - A firewall in C (NFQUEUE) that blocks the attacks from my labs and feeds alerts to Wazuh and Sentinel — low-level packet parsing, fuzz-tested.
+- Working through 20+ Active Directory attack techniques in my lab, and writing detections for each in Microsoft Sentinel (KQL) and Splunk (SPL).
 
 ## Experience
 
