@@ -6,7 +6,7 @@ Most of what I build follows one thread: find vulnerabilities, fix them, verify 
 
 ## Featured projects
 
-- **[payment-detections](https://github.com/thyranystrom/payment-detections) - Woocommerce security project**
+**[payment-detections](https://github.com/thyranystrom/payment-detections) - Woocommerce security project**
 
 WooCommerce payment gateway with security telemetry shipped to Microsoft Sentinel, 7 KQL detections (threshold, NRT, anomaly, correlation) with ADS and runbooks, and automated rule tests in CI. Built during my internship at Krokedil.
 
