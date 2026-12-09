@@ -6,6 +6,10 @@ Most of what I build follows one thread: find vulnerabilities, fix them, verify 
 
 ## Featured projects
 
+- **[payment-detections](https://github.com/thyranystrom/payment-detections) - Woocommerce security project**
+
+WooCommerce payment gateway with security telemetry shipped to Microsoft Sentinel, 7 KQL detections (threshold, NRT, anomaly, correlation) with ADS and runbooks, and automated rule tests in CI. Built during my internship at Krokedil.
+
 **[ad-lab](https://github.com/thyranystrom/ad-lab) — Active Directory attack & detection lab**
 
 Built a Windows AD domain from scratch, attacked it from Kali (BloodHound, Kerberoasting, password spraying), then detected each attack — on the DC and in **Microsoft Sentinel** with KQL analytics rules, including alert-grouping tuning. The whole Sentinel stack is managed as **detection-as-code** with Terraform and a GitHub Actions pipeline (OIDC, no stored secrets). Full write-ups with MITRE ATT&CK mappings and remediation.
