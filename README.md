@@ -1,14 +1,16 @@
 # Hi, I'm Thyra
 
-I'm a 3rd-year Computer Science student (Karlstad University), focused on cybersecurity. I like understanding how systems break and then making sure they don't — from the application layer down to the network. My goal is to work as a security engineer, and to start a master's in cybersecurity.
+I'm a 3rd-year Computer Science student (Karlstad University), focused on cybersecurity. I like understanding how systems break and then making sure they don't — from the application layer down to the network. My goal is to work in SOC/Detection engineering, and to start a master's in cybersecurity in September 2027.
+
+Based in Värmland, Sweden. Open to part-time remote roles in SOC / security operations now, full-time over the summer 2027, and part-time alongside my master's from autumn 2027.
 
 Most of what I build follows one thread: find vulnerabilities, fix them, verify the fix, and make sure the next attack gets detected.
 
 ## Featured projects
 
-**[payment-detections](https://github.com/thyranystrom/payment-detections) - Woocommerce security project**
+**[payment-detections](https://github.com/thyranystrom/payment-detections) — Detection engineering for a WooCommerce payment gateway**
 
-WooCommerce payment gateway with security telemetry shipped to Microsoft Sentinel, 7 KQL detections (threshold, NRT, anomaly, correlation) with ADS and runbooks, and automated rule tests in CI. Built during my internship at Krokedil.
+Attacked the gateway with my own scripts (replay, card testing, signature tampering, race conditions), then built security telemetry shipped to Microsoft Sentinel, 7 KQL detections (threshold, NRT, anomaly, correlation) with ADS and runbooks, and automated rule tests in CI. Built during my internship at Krokedil.
 
 **[ad-lab](https://github.com/thyranystrom/ad-lab) — Active Directory attack & detection lab**
 
@@ -23,13 +25,14 @@ A static analysis tool with AST-based taint analysis and a WordPress-aware rule 
 A blue-team lab on Wazuh SIEM: simulating attacks, detecting them, and writing incident reports mapped to MITRE ATT&CK — including a full SQL injection → RCE chain and its remediation.
 
 ## Currently working on
-- A firewall in C (NFQUEUE) that blocks the attacks from my labs and feeds alerts to Wazuh and Sentinel — low-level packet parsing, fuzz-tested.
-- Working through 20+ Active Directory attack techniques in my lab, and writing detections for each in Microsoft Sentinel (KQL) and Splunk (SPL).
+- TryHackMe SOC Level 1, then SOC Level 2
+- Deepening my AD lab: one attack technique per week – attack → detect → harden → re-test
+- Preparing for Microsoft Applied Skills (Sentinel) and SC-200
 
 ## Experience
 
-Hands-on experience through an IT internship covering QA testing, penetration testing and software engineering.
+IT internship at Krokedil (WooCommerce payments): QA testing, penetration testing, software engineering, and building security monitoring with Microsoft Sentinel.
 
 ## Tools & tech used across these projects
 
-Python · C · PowerShell · Active Directory · Microsoft Sentinel · KQL · Azure · Terraform · GitHub Actions · Wazuh · BloodHound · Impacket · hashcat · Burp Suite · Docker · MITRE ATT&CK · OWASP · Linux
+Python · C · PowerShell · Active Directory · Microsoft Sentinel · KQL · Azure · Terraform · GitHub Actions · Wazuh · BloodHound · Impacket · hashcat · Burp Suite · Docker · MITRE ATT&CK · OWASP · Linux · PHP
