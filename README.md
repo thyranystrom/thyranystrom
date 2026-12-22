@@ -6,7 +6,7 @@
 - Attack → detect → test: AD attacks (Kerberoasting, Pass-the-Hash, DCSync…) and payment-fraud attacks
 - **Detection-as-code**: Terraform + GitHub Actions (OIDC), automated rule tests in CI
 - IT internship at Krokedil: pentest, QA and security monitoring
-- Värmland, Sweden · open to part-time **remote or hybrid** SOC roles now, full-time summer 2027
+- Värmland, Sweden · open to **remote or hybrid** SOC roles now, full-time summer 2027
 - [LinkedIn](https://linkedin.com/in/thyranystrom)
 
 Most of what I build follows one thread: find vulnerabilities, fix them, verify the fix, and make sure the next attack gets detected.
