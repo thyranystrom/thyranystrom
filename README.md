@@ -1,6 +1,6 @@
 # Hi, I'm Thyra
 
-**Final-year Computer Science student (Karlstad University) · aiming for SOC / Detection Engineering**
+**3rd-year Computer Science student (Karlstad University) · aiming for SOC / Detection Engineering, planning to start a Master's in Cybersecurity in autumn 2027**
 
 - Built **14 KQL detections** in Microsoft Sentinel across two projects, mapped to MITRE ATT&CK
 - Attack → detect → test: AD attacks (Kerberoasting, Pass-the-Hash, DCSync…) and payment-fraud attacks
