@@ -1,8 +1,13 @@
 # Hi, I'm Thyra
 
-I'm a 3rd-year Computer Science student (Karlstad University), focused on cybersecurity. I like understanding how systems break and then making sure they don't — from the application layer down to the network. My goal is to work in SOC/Detection engineering, and to start a master's in cybersecurity in September 2027.
+**Final-year Computer Science student (Karlstad University) · aiming for SOC / Detection Engineering**
 
-Based in Värmland, Sweden. Open to part-time remote roles in SOC / security operations now, full-time over the summer 2027, and part-time alongside my master's from autumn 2027.
+- Built **14 KQL detections** in Microsoft Sentinel across two projects, mapped to MITRE ATT&CK
+- Attack → detect → test: AD attacks (Kerberoasting, Pass-the-Hash, DCSync…) and payment-fraud attacks
+- **Detection-as-code**: Terraform + GitHub Actions (OIDC), automated rule tests in CI
+- IT internship at Krokedil: pentest, QA and security monitoring
+- Värmland, Sweden · open to part-time **remote or hybrid** SOC roles now, full-time summer 2027
+- [LinkedIn](https://linkedin.com/in/thyranystrom)
 
 Most of what I build follows one thread: find vulnerabilities, fix them, verify the fix, and make sure the next attack gets detected.
 
