@@ -14,7 +14,7 @@ Attacked the gateway with my own scripts (replay, card testing, signature tamper
 
 **[ad-lab](https://github.com/thyranystrom/ad-lab) — Active Directory attack & detection lab**
 
-Built a Windows AD domain from scratch, attacked it from Kali (BloodHound, Kerberoasting, password spraying), then detected each attack — on the DC and in **Microsoft Sentinel** with KQL analytics rules, including alert-grouping tuning. The whole Sentinel stack is managed as **detection-as-code** with Terraform and a GitHub Actions pipeline (OIDC, no stored secrets). Full write-ups with MITRE ATT&CK mappings and remediation.
+Built a Windows AD domain from scratch, attacked it from Kali (BloodHound, Kerberoasting, password spraying, Pass-the-Hash, DCSync, NTLMv1 downgrade), then detected the credential-access and lateral-movement techniques — on the DC and in **Microsoft Sentinel** with KQL analytics rules, including alert-grouping tuning. The whole Sentinel stack is managed as **detection-as-code** with Terraform and a GitHub Actions pipeline (OIDC, no stored secrets). Full write-ups with MITRE ATT&CK mappings and remediation.
 
 **[scanner](https://github.com/thyranystrom/scanner) — SAST tool for WooCommerce/WordPress**
 
@@ -27,7 +27,7 @@ A blue-team lab on Wazuh SIEM: simulating attacks, detecting them, and writing i
 ## Currently working on
 - TryHackMe SOC Level 1, then SOC Level 2
 - Deepening my AD lab: one attack technique per week – attack → detect → harden → re-test
-- Preparing for Microsoft Applied Skills (Sentinel) and SC-200
+- Preparing for SC-200 (Microsoft Security Operations Analyst)
 
 ## Experience
 
